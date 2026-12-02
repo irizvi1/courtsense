@@ -33,7 +33,25 @@ A separate, bounded experiment. It does not start Phase 1.
   frames are split by time, not at random, because neighbouring frames are
   near-duplicates.
 
-**Pass threshold:** TODO(owner): set before any labeling starts.
+### Pass criteria (set before labeling, 2026-12-01)
+
+Measured on held-back frames from the same clip used for training.
+
+- Pass: ball recall >= 70%, with fewer than 0.5 false ball detections per frame.
+- Marginal: ball recall 50-70%. Proceed, but record footage quality as the
+  primary risk in the README.
+- Fail: ball recall < 50%. The ball is below the resolution floor at 720p, so
+  the answer is better footage, not a better model.
+
+Functional check, independent of the above: at least 5 ball detections across
+a single shot flight (roughly 30-45 frames). A parabola fit needs that many
+clean points to be stable, so fewer than 5 means the trajectory model has
+nothing to work with regardless of aggregate recall.
+
+The bar is set high deliberately. Held-back frames from an 82-second clip are
+seconds away from their training neighbours, with the same gym and lighting, so
+this is close to the easiest possible test. A strong number here is weak
+evidence; a weak number is conclusive.
 
 This is a development measurement on one clip. It is not a held-out result and
 cannot be quoted as one.
