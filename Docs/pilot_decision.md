@@ -40,8 +40,11 @@ Measured on held-back frames from the same clip used for training.
 - Pass: ball recall >= 70%, with fewer than 0.5 false ball detections per frame.
 - Marginal: ball recall 50-70%. Proceed, but record footage quality as the
   primary risk in the README.
-- Fail: ball recall < 50%. The ball is below the resolution floor at 720p, so
-  the answer is better footage, not a better model.
+- Fail: ball recall < 50%. Annotated gate frames show the ball at roughly 23 to
+  38 pixels wide, so a failure at that size is not a resolution limit. It
+  would point at occlusion from a floor-level camera, motion blur, or too few
+  labeled frames, and the response is better camera position rather than a
+  better model.
 
 Functional check, independent of the above: at least 5 ball detections across
 a single shot flight (roughly 30-45 frames). A parabola fit needs that many
