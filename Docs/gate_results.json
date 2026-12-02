@@ -1,0 +1,72 @@
+{
+  "clip": {
+    "path": "data\\IMG_5626.MP4",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.999,
+    "frame_count": 2463,
+    "duration_sec": 82.1
+  },
+  "model": "yolov8n.pt (pretrained COCO)",
+  "params": {
+    "sample_every": 3,
+    "shot_windows_sec": [
+      [
+        10,
+        13
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        35,
+        38
+      ],
+      [
+        50,
+        53
+      ]
+    ],
+    "report_confs": [
+      0.1,
+      0.25
+    ],
+    "decision_conf": 0.25
+  },
+  "metrics": {
+    "conf_0.10": {
+      "overall": {
+        "frames_sampled": 821,
+        "frames_with_ball": 2,
+        "detection_rate": 0.0024,
+        "median_conf": 0.1542,
+        "median_ball_width_px": 41.35
+      },
+      "shot_windows": {
+        "frames_sampled": 120,
+        "frames_with_ball": 0,
+        "detection_rate": 0.0,
+        "median_conf": null,
+        "median_ball_width_px": null
+      }
+    },
+    "conf_0.25": {
+      "overall": {
+        "frames_sampled": 821,
+        "frames_with_ball": 0,
+        "detection_rate": 0.0,
+        "median_conf": null,
+        "median_ball_width_px": null
+      },
+      "shot_windows": {
+        "frames_sampled": 120,
+        "frames_with_ball": 0,
+        "detection_rate": 0.0,
+        "median_conf": null,
+        "median_ball_width_px": null
+      }
+    }
+  },
+  "verdict": "source better footage or pivot"
+}

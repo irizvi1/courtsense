@@ -1,0 +1,91 @@
+{
+  "clip": {
+    "path": "data/IMG_5626.MP4",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.999,
+    "frame_count": 2463,
+    "duration_sec": 82.1
+  },
+  "model": "yolov8s.pt (pretrained COCO)",
+  "params": {
+    "sample_every": 3,
+    "imgsz": 1280,
+    "windows_only": true,
+    "shot_windows_sec": [
+      [
+        10,
+        13
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        35,
+        38
+      ],
+      [
+        50,
+        53
+      ]
+    ],
+    "report_confs": [
+      0.05,
+      0.1,
+      0.25
+    ],
+    "decision_conf": 0.25
+  },
+  "metrics": {
+    "conf_0.05": {
+      "overall": {
+        "frames_sampled": 120,
+        "frames_with_ball": 11,
+        "detection_rate": 0.0917,
+        "median_conf": 0.1245,
+        "median_ball_width_px": 39.42
+      },
+      "shot_windows": {
+        "frames_sampled": 120,
+        "frames_with_ball": 11,
+        "detection_rate": 0.0917,
+        "median_conf": 0.1245,
+        "median_ball_width_px": 39.42
+      }
+    },
+    "conf_0.10": {
+      "overall": {
+        "frames_sampled": 120,
+        "frames_with_ball": 7,
+        "detection_rate": 0.0583,
+        "median_conf": 0.2501,
+        "median_ball_width_px": 42.92
+      },
+      "shot_windows": {
+        "frames_sampled": 120,
+        "frames_with_ball": 7,
+        "detection_rate": 0.0583,
+        "median_conf": 0.2501,
+        "median_ball_width_px": 42.92
+      }
+    },
+    "conf_0.25": {
+      "overall": {
+        "frames_sampled": 120,
+        "frames_with_ball": 4,
+        "detection_rate": 0.0333,
+        "median_conf": 0.4178,
+        "median_ball_width_px": 43.31
+      },
+      "shot_windows": {
+        "frames_sampled": 120,
+        "frames_with_ball": 4,
+        "detection_rate": 0.0333,
+        "median_conf": 0.4178,
+        "median_ball_width_px": 43.31
+      }
+    }
+  },
+  "verdict": "source better footage or pivot"
+}
